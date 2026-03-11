@@ -1,0 +1,10 @@
+
+File: test_sales.csv
+
+Rows: 3
+Columns: 3
+
+Column Names:
+customer_id
+amount
+region
